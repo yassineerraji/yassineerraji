@@ -1,9 +1,9 @@
 {
   "username": "yassineerraji",
-  "generated_at": "2026-11-29T15:34:34.660009+00:00",
-  "total": 285,
+  "generated_at": "2026-11-30T19:15:03.435806+00:00",
+  "total": 286,
   "current_streak": 0,
-  "longest_streak": 83,
+  "longest_streak": 84,
   "best_day": {
     "date": "2026-09-26",
     "count": 22,
@@ -22,7 +22,7 @@
     "2026-08": 61,
     "2026-09": 72,
     "2026-10": 64,
-    "2026-11": 48
+    "2026-11": 49
   },
   "days": [
     {
@@ -1847,6 +1847,11 @@
     },
     {
       "date": "2026-11-29",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-11-30",
       "count": 0,
       "level": 0
     }
